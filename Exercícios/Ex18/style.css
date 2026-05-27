@@ -1,0 +1,30 @@
+body {
+    display: flex;
+    gap: 10px;
+    width: fit-content;
+}
+div {
+    display: inline-block;
+    border: 1px solid black;
+    text-align: center;
+    height: 200px;
+    width: 200px;
+}
+
+#d1{
+    background-color: aqua;
+}
+
+#d2{
+    background-color: blueviolet;
+}
+
+#d3{
+    background-color: chocolate;
+}
+
+#d1:hover,
+#d2:hover,
+#d3:hover {
+    background-color: black;
+}

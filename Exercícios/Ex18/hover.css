@@ -1,0 +1,17 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+div > p{
+    display: none;
+}
+
+div:hover{
+    color: rgb(44, 17, 165);
+}
+
+div:hover > p{
+    display: block;
+    width: 300px;
+    background-color: chartreuse;
+}

@@ -1,0 +1,19 @@
+@charset "UTF8";
+
+H1{
+    background-color: lightgray;
+    height: 300PX;
+    width: 300PX;
+
+    border:10px solid gray;
+
+    padding: 10px;
+
+    margin: 20px auto 40px;
+}
+
+a{
+     border-width: 5px;
+    border-style: solid;
+    border-color: blueviolet;
+}

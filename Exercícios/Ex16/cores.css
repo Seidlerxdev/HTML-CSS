@@ -1,0 +1,38 @@
+/* Paleta de Cores */
+:root {
+  /*cores do projeto*/
+  --cor-primaria: #003b81;
+  --cor-secundaria: #ffcc00;
+  --cor-terciaria: #8aba18;
+  /*cores do basicas*/
+  --cor-quaternaria: #f5f5f5;
+  --cor-quinaria: #171717;
+  /*cores de sinalização*/
+  --cor-senaria: #4ccfd8;
+  --cor-setenaria: #ca384f;
+  --cor-octonaria: #393c43;
+  /*tamanho das fontes no celular*/
+  --Sizemobile-tit: medium;
+  --Sizemobile-prg: x-small;
+  /*tamanho das fontes no tablet*/
+  --Sizetablet-tit: medium;
+  --Sizetablet-prg: x-small;
+  /*tamanho das fontes no desktop*/
+  --Sizedesktop-tit: large;
+  --Sizedesktop-prg: small;
+}
+
+/* aqui cores */
+
+:root{
+--cor01:#ff3325;
+--cor:#fbf77b;
+
+
+}
+
+:root{
+--tamanhoM:18px;
+
+
+}
